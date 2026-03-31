@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛡️ CyberGuard Pro | Անվտանգության Հարթակ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body class="dark-theme">
+
+    <nav class="navbar">
+        <div class="logo">CYBER<span>GUARD</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Գլխավոր</a></li>
+            <li><a href="#dashboard">Դաշբորդ</a></li>
+            <li><a href="#pricing">Սակագներ</a></li>
+            <li><a href="#contact">Կապ</a></li>
+        </ul>
+        <button id="theme-toggle">🌓 Փոխել Ոճը</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch">ԱՊԱՀՈՎ ՄԻՋԱՎԱՅՐ 2.0</h1>
+            <p>Մենք պաշտպանում ենք այն, ինչը թանկ է ձեզ համար: Բացահայտեք կիբեռանվտանգության նորագույն լուծումները:</p>
+            <div class="hero-btns">
+                <!-- <button class="btn-primary">Սկսել Այսօր</button>
+                <button class="btn-outline">Տեսնել Դեմոն</button> -->
+            </div>
+        </div>
+    </header>
+
+    <section id="dashboard" class="dashboard-preview">
+        <div class="container">
+            <h2 class="section-title">Անվտանգության Մոնիտորինգ</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Հարձակումներ</h3>
+                    <div class="counter" data-target="12450">0</div>
+                    <p>Կանխված այս ամիս</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Պաշտպանվածություն</h3>
+                    <div class="counter" data-target="100">0</div>
+                    <p>Տոկոսային հարաբերություն</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Օգտատերեր</h3>
+                    <div class="counter" data-target="8500">0</div>
+                    <p>Ակտիվ պաշտպանության տակ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <section class="features-section">
+    <div class="container">
+        <h2 class="section-title">Թվային Իմաստության Հիմնասյուները</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="card-icon">🔒</div>
+                <h3>Գաղտնիություն</h3>
+                <p>Տվյալների պաշտպանություն չարտոնված մուտքերից:</p>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">🛡️</div>
+                <h3>Ամբողջականություն</h3>
+                <p>Տեղեկատվության ճշգրտության և անփոփոխելիության երաշխիք:</p>
+            </div>
+            <div class="feature-card">
+                <div class="card-icon">⚡</div>
+                <h3>Հասանելիություն</h3>
+                <p>Տվյալների անխափան մուտքը լիազորված օգտատերերի համար:</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="terminal-section">
+    <div class="container">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="btns"><span></span><span></span><span></span></div>
+                <div class="title">Security_Scanner_v2.0.exe</div>
+            </div>
+            <div class="terminal-body" id="terminalOutput">
+                <p>> Համակարգը պատրաստ է սկանավորման...</p>
+            </div>
+            <button class="scan-btn" onclick="runDiagnostic()">Սկսել Ախտորոշումը</button>
+        </div>
+    </div>
+</section>
+    <section id="advices" class="advices-section">
+    <div class="container">
+        <h2 class="section-title">Պրոֆեսիոնալ Խորհուրդներ</h2>
+        <div class="advice-grid">
+            <div class="advice-card">
+                <div class="advice-front">
+                    <i class="fas fa-fingerprint"></i>
+                    <h3>Կենսաչափական Տվյալներ</h3>
+                </div>
+                <div class="advice-back">
+                    <p>Օգտագործեք FaceID կամ մատնահետք: Դրանք գրեթե անհնար է կեղծել հեռավորության վրա:</p>
+                </div>
+            </div>
+            <div class="advice-card">
+                <div class="advice-front">
+                    <i class="fas fa-sync"></i>
+                    <h3>Թարմացումներ</h3>
+                </div>
+                <div class="advice-back">
+                    <p>Մի՛ հետաձգեք ծրագրերի թարմացումը: Դրանք հաճախ փակում են անվտանգության «ծակերը»:</p>
+                </div>
+            </div>
+            <div class="advice-card">
+                <div class="advice-front">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Հանրային Wi-Fi</h3>
+                </div>
+                <div class="advice-back">
+                    <p>Խուսափեք բանկային գործարքներից բաց Wi-Fi ցանցերում: Օգտագործեք VPN կապ:</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="contact">
+        <div class="contact-card">
+            <h2>Մնանք Կապի Մեջ</h2>
+            <form id="cyberForm">
+                <div class="input-box">
+                    <input type="text" id="name" placeholder="Ձեր Անունը" required>
+                </div>
+                <div class="input-box">
+                    <input type="email" id="email" placeholder="Էլ. Փոստ" required>
+                </div>
+                <textarea id="message" placeholder="Հաղորդագրություն..."></textarea>
+                <p id="validation-text"></p>
+                <button type="button" onclick="submitProject()">Ուղարկել</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CyberGuard Pro. Պատրաստված է պաշտպանության համար:</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
